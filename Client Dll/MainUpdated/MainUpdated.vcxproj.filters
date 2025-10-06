@@ -1,0 +1,262 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Source\Custom">
+      <UniqueIdentifier>{66aaea13-d55f-4333-915f-ba0eb142f76c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Interface">
+      <UniqueIdentifier>{5038684d-a994-4d21-9af9-f1b18773e0a8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Item">
+      <UniqueIdentifier>{0c9cb4cb-b3c2-44bc-bd7c-bc9a1247c3a4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\User">
+      <UniqueIdentifier>{3dcc0736-8bd6-4ecd-904b-52bb1d25244c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Main">
+      <UniqueIdentifier>{27f61d25-87e9-4467-9fed-3c3aee78cac5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Anti Hack">
+      <UniqueIdentifier>{d8450f88-845b-4c5d-a490-2ba0a96cc0bb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Other">
+      <UniqueIdentifier>{f8fc6b24-f0ff-4e5d-8297-7b800bd4555b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Util">
+      <UniqueIdentifier>{4c4134d6-305f-440a-aed9-6f430c39d4c6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Game">
+      <UniqueIdentifier>{b184f7b1-03a0-4ff0-a364-014b6823b828}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="ReadScript.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="CustomWingEffect.cpp">
+      <Filter>Source\Custom</Filter>
+    </ClCompile>
+    <ClCompile Include="CustomWing.cpp">
+      <Filter>Source\Custom</Filter>
+    </ClCompile>
+    <ClCompile Include="CustomDynamicEffect.cpp">
+      <Filter>Source\Custom</Filter>
+    </ClCompile>
+    <ClCompile Include="Interface.cpp">
+      <Filter>Source\Interface</Filter>
+    </ClCompile>
+    <ClCompile Include="Item.cpp">
+      <Filter>Source\Item</Filter>
+    </ClCompile>
+    <ClCompile Include="GUIMgr.cpp">
+      <Filter>Source\Interface</Filter>
+    </ClCompile>
+    <ClCompile Include="CustomRankLevel.cpp">
+      <Filter>Source\Custom</Filter>
+    </ClCompile>
+    <ClCompile Include="User.cpp">
+      <Filter>Source\User</Filter>
+    </ClCompile>
+    <ClCompile Include="Main.cpp">
+      <Filter>Source\Main</Filter>
+    </ClCompile>
+    <ClCompile Include="MainPCH.cpp">
+      <Filter>Source\Main</Filter>
+    </ClCompile>
+    <ClCompile Include="MainServerInfo.cpp">
+      <Filter>Source\Main</Filter>
+    </ClCompile>
+    <ClCompile Include="InputOutput.cpp">
+      <Filter>Source\Main</Filter>
+    </ClCompile>
+    <ClCompile Include="NewEncode.cpp">
+      <Filter>Source\Main</Filter>
+    </ClCompile>
+    <ClCompile Include="PacketEncDec.cpp">
+      <Filter>Source\Main</Filter>
+    </ClCompile>
+    <ClCompile Include="PacketManager.cpp">
+      <Filter>Source\Main</Filter>
+    </ClCompile>
+    <ClCompile Include="Protocol.cpp">
+      <Filter>Source\Main</Filter>
+    </ClCompile>
+    <ClCompile Include="AntiCheat.cpp">
+      <Filter>Source\Anti Hack</Filter>
+    </ClCompile>
+    <ClCompile Include="HackCheck.cpp">
+      <Filter>Source\Anti Hack</Filter>
+    </ClCompile>
+    <ClCompile Include="Common.cpp">
+      <Filter>Source\Main</Filter>
+    </ClCompile>
+    <ClCompile Include="CustomObject.cpp">
+      <Filter>Source\Custom</Filter>
+    </ClCompile>
+    <ClCompile Include="Reconnect.cpp">
+      <Filter>Source\Other</Filter>
+    </ClCompile>
+    <ClCompile Include="CashShop.cpp">
+      <Filter>Source\Other</Filter>
+    </ClCompile>
+    <ClCompile Include="CastleSiege.cpp">
+      <Filter>Source\Other</Filter>
+    </ClCompile>
+    <ClCompile Include="PrintPlayer.cpp">
+      <Filter>Source\Other</Filter>
+    </ClCompile>
+    <ClCompile Include="FontHook.cpp">
+      <Filter>Source\Interface</Filter>
+    </ClCompile>
+    <ClCompile Include="Font.cpp">
+      <Filter>Source\Interface</Filter>
+    </ClCompile>
+    <ClCompile Include="CustomItem.cpp">
+      <Filter>Source\Custom</Filter>
+    </ClCompile>
+    <ClCompile Include="CustomMaps.cpp">
+      <Filter>Source\Custom</Filter>
+    </ClCompile>
+    <ClCompile Include="Util.cpp">
+      <Filter>Source\Util</Filter>
+    </ClCompile>
+    <ClCompile Include="zzzmathlib.cpp">
+      <Filter>Source\Util</Filter>
+    </ClCompile>
+    <ClCompile Include="CustomRankServer.cpp">
+      <Filter>Source\Custom</Filter>
+    </ClCompile>
+    <ClCompile Include="Other.cpp">
+      <Filter>Source\Other</Filter>
+    </ClCompile>
+    <ClCompile Include="EventEntryLevel.cpp">
+      <Filter>Source\Game</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="CustomWingEffect.h">
+      <Filter>Source\Custom</Filter>
+    </ClInclude>
+    <ClInclude Include="CustomWing.h">
+      <Filter>Source\Custom</Filter>
+    </ClInclude>
+    <ClInclude Include="CustomDynamicEffect.h">
+      <Filter>Source\Custom</Filter>
+    </ClInclude>
+    <ClInclude Include="Interface.h">
+      <Filter>Source\Interface</Filter>
+    </ClInclude>
+    <ClInclude Include="Item.h">
+      <Filter>Source\Item</Filter>
+    </ClInclude>
+    <ClInclude Include="GUIMgr.h">
+      <Filter>Source\Interface</Filter>
+    </ClInclude>
+    <ClInclude Include="CustomRankLevel.h">
+      <Filter>Source\Custom</Filter>
+    </ClInclude>
+    <ClInclude Include="User.h">
+      <Filter>Source\User</Filter>
+    </ClInclude>
+    <ClInclude Include="MainServerInfo.h">
+      <Filter>Source\Main</Filter>
+    </ClInclude>
+    <ClInclude Include="MainPCH.h">
+      <Filter>Source\Main</Filter>
+    </ClInclude>
+    <ClInclude Include="Main.h">
+      <Filter>Source\Main</Filter>
+    </ClInclude>
+    <ClInclude Include="PacketEncDec.h">
+      <Filter>Source\Main</Filter>
+    </ClInclude>
+    <ClInclude Include="Offset.h">
+      <Filter>Source\Main</Filter>
+    </ClInclude>
+    <ClInclude Include="Packet.h">
+      <Filter>Source\Main</Filter>
+    </ClInclude>
+    <ClInclude Include="NewEncode.h">
+      <Filter>Source\Main</Filter>
+    </ClInclude>
+    <ClInclude Include="InputOutput.h">
+      <Filter>Source\Main</Filter>
+    </ClInclude>
+    <ClInclude Include="Protocol.h">
+      <Filter>Source\Main</Filter>
+    </ClInclude>
+    <ClInclude Include="HackCheck.h">
+      <Filter>Source\Anti Hack</Filter>
+    </ClInclude>
+    <ClInclude Include="GamePacket.h">
+      <Filter>Source\Main</Filter>
+    </ClInclude>
+    <ClInclude Include="AntiCheat.h">
+      <Filter>Source\Anti Hack</Filter>
+    </ClInclude>
+    <ClInclude Include="Common.h">
+      <Filter>Source\Main</Filter>
+    </ClInclude>
+    <ClInclude Include="CustomObject.h">
+      <Filter>Source\Custom</Filter>
+    </ClInclude>
+    <ClInclude Include="Macros.h">
+      <Filter>Source\Other</Filter>
+    </ClInclude>
+    <ClInclude Include="Defines.h">
+      <Filter>Source\Main</Filter>
+    </ClInclude>
+    <ClInclude Include="PacketManager.h">
+      <Filter>Source\Main</Filter>
+    </ClInclude>
+    <ClInclude Include="ByteBuffer.h">
+      <Filter>Source\Main</Filter>
+    </ClInclude>
+    <ClInclude Include="CashShop.h">
+      <Filter>Source\Other</Filter>
+    </ClInclude>
+    <ClInclude Include="CastleSiege.h">
+      <Filter>Source\Other</Filter>
+    </ClInclude>
+    <ClInclude Include="PrintPlayer.h">
+      <Filter>Source\Other</Filter>
+    </ClInclude>
+    <ClInclude Include="ReadScript.h">
+      <Filter>Source\Other</Filter>
+    </ClInclude>
+    <ClInclude Include="Reconnect.h">
+      <Filter>Source\Other</Filter>
+    </ClInclude>
+    <ClInclude Include="FontHook.h">
+      <Filter>Source\Interface</Filter>
+    </ClInclude>
+    <ClInclude Include="Font.h">
+      <Filter>Source\Interface</Filter>
+    </ClInclude>
+    <ClInclude Include="CustomItem.h">
+      <Filter>Source\Custom</Filter>
+    </ClInclude>
+    <ClInclude Include="CustomMaps.h">
+      <Filter>Source\Custom</Filter>
+    </ClInclude>
+    <ClInclude Include="Util.h">
+      <Filter>Source\Util</Filter>
+    </ClInclude>
+    <ClInclude Include="zzzmathlib.h">
+      <Filter>Source\Util</Filter>
+    </ClInclude>
+    <ClInclude Include="CustomRankServer.h">
+      <Filter>Source\Custom</Filter>
+    </ClInclude>
+    <ClInclude Include="Other.h">
+      <Filter>Source\Other</Filter>
+    </ClInclude>
+    <ClInclude Include="EventEntryLevel.h">
+      <Filter>Source\Game</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>
